@@ -46,3 +46,15 @@ MITRE ATT&CK teknikleri: [T1046](https://attack.mitre.org/techniques/T1046/), [T
 
 **Aracımız hangi izi hedefleyecek ve neden?**  
 Aracımız; kısa sürede yoğunlaşan Telnet giriş denemelerini, varsayılan hesaplarla gerçekleşen başarılı girişleri ve başarılı giriş sonrasında görülen dosya indirme komutlarını hedefleyecektir. Bu izler, Mirai'nin IoT cihazlarını ele geçirip botnet'e dahil etme aşamalarını tespit etmeye yardımcı olur.
+
+## Kaynakça
+
+1. **Dyn.** “Dyn Analysis Summary of Friday October 21 Attack.” Dyn Blog, 2016. [Orijinal yazının arşivlenmiş bağlantısı](https://web.archive.org/web/20200625183317/https://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/). [İndekslenmiş olay analizi](https://postmortem.io/incidents/dyn--2016-10-21--managed-dns-ddos-mirai-attack/).
+2. **Microsoft Security Intelligence.** “Backdoor:Linux/Mirai.A.” 19 Ekim 2016, 15 Eylül 2017'de güncellendi. [Teknik açıklama](https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor%3ALinux%2FMirai.A).
+3. **ThousandEyes.** “The DDoS Attack on Dyn’s DNS Infrastructure.” [Olay ve DNS altyapısı analizi](https://www.thousandeyes.com/blog/dyn-dns-ddos-attack).
+4. **MITRE ATT&CK.** “Network Service Discovery (T1046).” [Teknik sayfası](https://attack.mitre.org/techniques/T1046/).
+5. **MITRE ATT&CK.** “Password Guessing (T1110.001).” [Teknik sayfası](https://attack.mitre.org/techniques/T1110/001/).
+6. **MITRE ATT&CK.** “Default Accounts (T1078.001).” [Teknik sayfası](https://attack.mitre.org/techniques/T1078/001/).
+7. **MITRE ATT&CK.** “Direct Network Flood (T1498.001).” [Teknik sayfası](https://attack.mitre.org/techniques/T1498/001/).
+
+*Erişim tarihi: 23 Aralık 2026.*
