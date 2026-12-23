@@ -1,0 +1,38 @@
+services:
+  iot-target:
+    build: ./target
+    container_name: mirai-iot-target
+    networks:
+      - lab_net
+    volumes:
+      - ./logs:/logs
+    restart: unless-stopped
+
+  packet-capture:
+    build: ./target
+    container_name: mirai-pcap-capture
+    network_mode: "service:iot-target"
+    depends_on:
+      - iot-target
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    volumes:
+      - ./captures:/captures
+    command: ["tcpdump", "-i", "any", "-U", "-w", "/captures/mirai-lab.pcap", "tcp", "port", "2323"]
+    restart: unless-stopped
+
+  attacker-sim:
+    image: python:3.12-alpine
+    container_name: mirai-attacker-sim
+    depends_on:
+      - iot-target
+    networks:
+      - lab_net
+    volumes:
+      - ./attacker:/lab:ro
+    command: ["sh", "-c", "while true; do sleep 3600; done"]
+
+networks:
+  lab_net:
+    internal: true
