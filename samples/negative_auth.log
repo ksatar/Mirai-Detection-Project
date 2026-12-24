@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-23T15:00:00+00:00", "source_ip": "172.23.0.8", "service": "telnet-simulator", "event": "auth_failed", "username": "guest"}
+{"timestamp": "2026-12-23T15:00:20+00:00", "source_ip": "172.23.0.9", "service": "telnet-simulator", "event": "auth_success", "username": "operator"}
+{"timestamp": "2026-12-23T15:00:25+00:00", "source_ip": "172.23.0.9", "service": "telnet-simulator", "event": "post_login_command", "username": "operator", "command": "help", "executed": false}
