@@ -1,0 +1,1 @@
+# No third-party dependencies. The detector uses Python's standard library only.
