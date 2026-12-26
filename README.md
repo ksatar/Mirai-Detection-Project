@@ -97,3 +97,7 @@ Beklenen sonuç: tüm testlerin `OK` ile tamamlanması.
 ## Günlük teslim yaklaşımı
 
 Her günün çıktısı ayrı dosya/klasörler hâlinde tutulur. GitHub'a yeni veya güncellenmiş dosyalar ancak kullanıcı onayı alındıktan sonra yüklenir.
+
+## Yapay Zekâ Kullanım Beyanı
+
+Bu projenin geliştirilmesi sürecinde OpenAI ChatGPT yapay zekâ aracından destek alınmıştır.
